@@ -1,0 +1,12 @@
+.carousel-custom {
+  max-width: 100%;
+  margin: auto;
+}
+
+.carousel-img {
+  height: 380px;          /* SAME height for all slides */
+  object-fit: cover;      /* high quality crop */
+  object-position: center; /* keeps focus centered */
+  border-radius: 10px;
+}
+
